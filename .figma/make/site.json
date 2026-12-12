@@ -1,0 +1,10 @@
+{
+  "description": "Showcases elegant jewelry collections with refined visuals and product details, helping shoppers discover pieces and explore a jewelry brand.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
